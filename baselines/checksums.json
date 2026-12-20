@@ -1,0 +1,14 @@
+{
+  "baselines/mols_2_n10_parker.json": "8c2c5349ce14a5282bd14cbefb99c1ada01fd729b2266fc89fabf05120ec0233",
+  "baselines/mols_3_n4.json": "78d06567249687d820cd661e50ddecbfc621b7d87deb5c21a602f748b8f761c1",
+  "baselines/mols_3_n5.json": "6e08f3021b034c275b9ae88a74e3ea0051b8f415a5d24071574dc3416fd49ac1",
+  "baselines/mols_3_n7.json": "43a579d343c548bc2db53f7fa7edee0fbc9be9ad28b738acc344e2daa471c8d7",
+  "baselines/mols_3_n8.json": "208c29ef5237edb6aade486c6a623493303e3bd289f113313d2363e43a7506a1",
+  "baselines/mols_3_n9.json": "a6d592d9d526a3b4bee2f6772781642c94cb85c1eaf2ce19f9e67dce2d73a4cd",
+  "baselines/unsat_2mols_n6.cnf": "22e2741fcbf6f76faa30ec243199183441b74eb25a9bc055a83ba81f64966871",
+  "baselines/unsat_2mols_n6.drat": "315ed0a05f4db5b2fd3cdc9cff9a63deafc5f3d6add2d4bb63d3222d4ac905ce",
+  "verifier/drat_check.c": "d3102f96d3d7b459adc43b18a9a942fba54f67bf3e2ed430d1b989f06bc8ed5a",
+  "verifier/self_test.py": "6088f1f5d3dd749dce455342822d60b8d7131d36d7918d4a2387e2e4044d3d24",
+  "verifier/verify_mols.py": "3ce49749185a393b578499ed9dcd05b10191a2aa604097055cfb4d60867a3da2",
+  "verifier/verify_sat_unsat.py": "8155762b07bef52a95f5bfd3369079055a110b4eca4a6551e8f3ace74aa98d1f"
+}

@@ -1,0 +1,286 @@
+{
+  "s5_total_subgroups": 156,
+  "a5_order2_elements": 15,
+  "a5_order2_subgroups": 15,
+  "a5_order2_conjugacy_classes": 1,
+  "canonical_c2_generator_in_s5": [1, 0, 3, 2, 4],
+  "theorem_2a_6b_sw4_c3_3": {
+    "pi": [1, 0, 3, 2, 5, 4, 7, 6, 8, 9],
+    "q": [1, 2, 0, 4, 5, 3, 7, 8, 6, 9],
+    "c_s9_pi_order": 384,
+    "c_s10_pi_order": 768,
+    "c_s10_q_order": 162,
+    "stab_c_q_0_order": 18,
+    "orb00_stabilizer_order": 6912,
+    "involutions_on_9_total": 2620,
+    "involutions_on_8_tau8_fixed": 764,
+    "c_pi_orbits_total": 38,
+    "c_pi_orbits_tau8_moved": 18,
+    "c_pi_orbits_tau8_fixed": 20,
+    "row9_pi_rho_involution_syntactic_verified": true,
+    "l1_9_9_eq_9_forced_verified": true,
+    "cnf_gauge_automorphism_verified": true,
+    "orb00_bijections_total": 40320,
+    "orb00_bijections_covered": 40320,
+    "orb00_a_bijections_count": 5760,
+    "orb00_b_bijections_count": 34560,
+    "orb00_bfs_disjoint_cover_verified": true,
+    "orb00_subcases": {
+      "orb00_a": {
+        "extra_y_units": [
+          ["y", 9, 8, 0],
+          ["y", 9, 0, 1],
+          ["y", 9, 1, 2],
+          ["y", 9, 2, 3]
+        ],
+        "covered_bijections": 5760
+      },
+      "orb00_b": {
+        "extra_y_units": [
+          ["y", 9, 8, 0],
+          ["y", 9, 0, 1],
+          ["y", 9, 1, 3],
+          ["y", 9, 2, 2]
+        ],
+        "covered_bijections": 34560
+      }
+    },
+    "canonical_orbits_tau8_fixed": [
+      {
+        "tau": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "rho": [1, 0, 3, 2, 5, 4, 7, 6, 8],
+        "orbit_size": 1,
+        "fixed_points_tau": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb00"
+      },
+      {
+        "tau": [0, 1, 2, 3, 4, 5, 7, 6, 8],
+        "rho": [1, 0, 3, 2, 5, 4, 6, 7, 8],
+        "orbit_size": 4,
+        "fixed_points_tau": [0, 1, 2, 3, 4, 5, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb01"
+      },
+      {
+        "tau": [0, 1, 2, 3, 4, 6, 5, 7, 8],
+        "rho": [1, 0, 3, 2, 5, 7, 4, 6, 8],
+        "orbit_size": 24,
+        "fixed_points_tau": [0, 1, 2, 3, 4, 7, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb02"
+      },
+      {
+        "tau": [0, 1, 2, 3, 5, 4, 7, 6, 8],
+        "rho": [1, 0, 3, 2, 4, 5, 6, 7, 8],
+        "orbit_size": 6,
+        "fixed_points_tau": [0, 1, 2, 3, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb03"
+      },
+      {
+        "tau": [0, 1, 2, 3, 6, 7, 4, 5, 8],
+        "rho": [1, 0, 3, 2, 7, 6, 5, 4, 8],
+        "orbit_size": 12,
+        "fixed_points_tau": [0, 1, 2, 3, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb04"
+      },
+      {
+        "tau": [0, 1, 2, 4, 3, 5, 7, 6, 8],
+        "rho": [1, 0, 3, 5, 2, 4, 6, 7, 8],
+        "orbit_size": 48,
+        "fixed_points_tau": [0, 1, 2, 5, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb05"
+      },
+      {
+        "tau": [0, 1, 2, 4, 3, 6, 5, 7, 8],
+        "rho": [1, 0, 3, 5, 2, 7, 4, 6, 8],
+        "orbit_size": 96,
+        "fixed_points_tau": [0, 1, 2, 7, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb06"
+      },
+      {
+        "tau": [0, 1, 3, 2, 5, 4, 7, 6, 8],
+        "rho": [1, 0, 2, 3, 4, 5, 6, 7, 8],
+        "orbit_size": 4,
+        "fixed_points_tau": [0, 1, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb07"
+      },
+      {
+        "tau": [0, 1, 3, 2, 6, 7, 4, 5, 8],
+        "rho": [1, 0, 2, 3, 7, 6, 5, 4, 8],
+        "orbit_size": 24,
+        "fixed_points_tau": [0, 1, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb08"
+      },
+      {
+        "tau": [0, 1, 4, 6, 2, 7, 3, 5, 8],
+        "rho": [1, 0, 5, 7, 3, 6, 2, 4, 8],
+        "orbit_size": 32,
+        "fixed_points_tau": [0, 1, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb09"
+      },
+      {
+        "tau": [0, 2, 1, 3, 4, 6, 5, 7, 8],
+        "rho": [1, 3, 0, 2, 5, 7, 4, 6, 8],
+        "orbit_size": 48,
+        "fixed_points_tau": [0, 3, 4, 7, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb10"
+      },
+      {
+        "tau": [0, 2, 1, 3, 5, 4, 7, 6, 8],
+        "rho": [1, 3, 0, 2, 4, 5, 6, 7, 8],
+        "orbit_size": 24,
+        "fixed_points_tau": [0, 3, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb11"
+      },
+      {
+        "tau": [0, 2, 1, 3, 6, 7, 4, 5, 8],
+        "rho": [1, 3, 0, 2, 7, 6, 5, 4, 8],
+        "orbit_size": 48,
+        "fixed_points_tau": [0, 3, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb12"
+      },
+      {
+        "tau": [0, 2, 1, 4, 3, 5, 7, 6, 8],
+        "rho": [1, 3, 0, 5, 2, 4, 6, 7, 8],
+        "orbit_size": 96,
+        "fixed_points_tau": [0, 5, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb13"
+      },
+      {
+        "tau": [0, 2, 1, 4, 3, 6, 5, 7, 8],
+        "rho": [1, 3, 0, 5, 2, 7, 4, 6, 8],
+        "orbit_size": 192,
+        "fixed_points_tau": [0, 7, 8],
+        "tau8_fixed": true,
+        "orbit_id": "orb14"
+      },
+      {
+        "tau": [1, 0, 3, 2, 5, 4, 7, 6, 8],
+        "rho": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+        "orbit_size": 1,
+        "fixed_points_tau": [8],
+        "tau8_fixed": true,
+        "orbit_id": "orb15"
+      },
+      {
+        "tau": [1, 0, 3, 2, 6, 7, 4, 5, 8],
+        "rho": [0, 1, 2, 3, 7, 6, 5, 4, 8],
+        "orbit_size": 12,
+        "fixed_points_tau": [8],
+        "tau8_fixed": true,
+        "orbit_id": "orb16"
+      },
+      {
+        "tau": [1, 0, 4, 6, 2, 7, 3, 5, 8],
+        "rho": [0, 1, 5, 7, 3, 6, 2, 4, 8],
+        "orbit_size": 32,
+        "fixed_points_tau": [8],
+        "tau8_fixed": true,
+        "orbit_id": "orb17"
+      },
+      {
+        "tau": [2, 3, 0, 1, 6, 7, 4, 5, 8],
+        "rho": [3, 2, 1, 0, 7, 6, 5, 4, 8],
+        "orbit_size": 12,
+        "fixed_points_tau": [8],
+        "tau8_fixed": true,
+        "orbit_id": "orb18"
+      },
+      {
+        "tau": [2, 4, 0, 6, 1, 7, 3, 5, 8],
+        "rho": [3, 5, 1, 7, 0, 6, 2, 4, 8],
+        "orbit_size": 48,
+        "fixed_points_tau": [8],
+        "tau8_fixed": true,
+        "orbit_id": "orb19"
+      }
+    ]
+  },
+  "theorem_2b_c2_a5": {
+    "normalized_action": "h(r,c,a,b,d) = (c,r,b,a,pi(d)): L0 idempotent SOLS(10), L1 = L0^T, L2[c][r] = pi(L2[r][c])",
+    "sw_classes": [
+      {
+        "sw": 0,
+        "pi": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+        "fix_pi": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+        "fix_pi_count": 10,
+        "num_vars": 3550,
+        "num_clauses": 68540,
+        "s10_diag_gauge_verified": true,
+        "fix_pi_transitivity_verified": true
+      },
+      {
+        "sw": 1,
+        "pi": [1, 0, 2, 3, 4, 5, 6, 7, 8, 9],
+        "fix_pi": [2, 3, 4, 5, 6, 7, 8, 9],
+        "fix_pi_count": 8,
+        "num_vars": 3530,
+        "num_clauses": 67990,
+        "s10_diag_gauge_verified": true,
+        "fix_pi_transitivity_verified": true
+      },
+      {
+        "sw": 2,
+        "pi": [1, 0, 3, 2, 4, 5, 6, 7, 8, 9],
+        "fix_pi": [4, 5, 6, 7, 8, 9],
+        "fix_pi_count": 6,
+        "num_vars": 3510,
+        "num_clauses": 67480,
+        "s10_diag_gauge_verified": true,
+        "fix_pi_transitivity_verified": true
+      },
+      {
+        "sw": 3,
+        "pi": [1, 0, 3, 2, 5, 4, 6, 7, 8, 9],
+        "fix_pi": [6, 7, 8, 9],
+        "fix_pi_count": 4,
+        "num_vars": 3490,
+        "num_clauses": 67010,
+        "s10_diag_gauge_verified": true,
+        "fix_pi_transitivity_verified": true
+      },
+      {
+        "sw": 4,
+        "pi": [1, 0, 3, 2, 5, 4, 7, 6, 8, 9],
+        "fix_pi": [8, 9],
+        "fix_pi_count": 2,
+        "num_vars": 3470,
+        "num_clauses": 66580,
+        "s10_diag_gauge_verified": true,
+        "fix_pi_transitivity_verified": true
+      },
+      {
+        "sw": 5,
+        "pi": [1, 0, 3, 2, 5, 4, 7, 6, 9, 8],
+        "fix_pi": [],
+        "fix_pi_count": 0,
+        "num_vars": 3450,
+        "num_clauses": 66181,
+        "s10_diag_gauge_verified": true,
+        "fix_pi_transitivity_verified": false
+      }
+    ],
+    "sw4_even_diagonal_multisets_up_to_swap": [
+      [10, 0],
+      [8, 2],
+      [6, 4]
+    ],
+    "sw4_remaining_after_no_m8": [
+      [10, 0],
+      [6, 4]
+    ],
+    "no_m8_mathematical_reason": "If fixed symbol v appears exactly n-2=8 times on the diagonal of L2 (WLOG L2[0..7][0..7]=v, L2[8][8]!=v, L2[9][9]!=v), Latinity of L2 forces the remaining 2 occurrences of v into (8,9) and (9,8). Since L0 is idempotent, L0 takes values 0..7 on the 8 diagonal cells where L2=v, so orthogonality of (L0,L2) forces {L0[8][9], L0[9][8]} = {8, 9}. But L0[8][8]=8 forbids L0[8][9]=8 (same row) and L0[9][9]=9 forbids L0[8][9]=9 (same column), immediate contradiction."
+  }
+}

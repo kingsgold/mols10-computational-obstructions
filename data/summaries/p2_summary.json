@@ -1,0 +1,1784 @@
+{
+  "round": "r10",
+  "pillar": "r10_p2_low_sym_s3_sw4_and_c2",
+  "all_verified": true,
+  "algebra": {
+    "s5_total_subgroups": 156,
+    "a5_order2_elements": 15,
+    "a5_order2_subgroups": 15,
+    "a5_order2_conjugacy_classes": 1,
+    "canonical_c2_generator_in_s5": [1, 0, 3, 2, 4],
+    "theorem_2a_6b_sw4_c3_3": {
+      "pi": [1, 0, 3, 2, 5, 4, 7, 6, 8, 9],
+      "q": [1, 2, 0, 4, 5, 3, 7, 8, 6, 9],
+      "c_s9_pi_order": 384,
+      "c_s10_pi_order": 768,
+      "c_s10_q_order": 162,
+      "stab_c_q_0_order": 18,
+      "orb00_stabilizer_order": 6912,
+      "involutions_on_9_total": 2620,
+      "involutions_on_8_tau8_fixed": 764,
+      "c_pi_orbits_total": 38,
+      "c_pi_orbits_tau8_moved": 18,
+      "c_pi_orbits_tau8_fixed": 20,
+      "row9_pi_rho_involution_syntactic_verified": true,
+      "l1_9_9_eq_9_forced_verified": true,
+      "cnf_gauge_automorphism_verified": true,
+      "orb00_bijections_total": 40320,
+      "orb00_bijections_covered": 40320,
+      "orb00_a_bijections_count": 5760,
+      "orb00_b_bijections_count": 34560,
+      "orb00_bfs_disjoint_cover_verified": true,
+      "orb00_subcases": {
+        "orb00_a": {
+          "extra_y_units": [
+            ["y", 9, 8, 0],
+            ["y", 9, 0, 1],
+            ["y", 9, 1, 2],
+            ["y", 9, 2, 3]
+          ],
+          "covered_bijections": 5760
+        },
+        "orb00_b": {
+          "extra_y_units": [
+            ["y", 9, 8, 0],
+            ["y", 9, 0, 1],
+            ["y", 9, 1, 3],
+            ["y", 9, 2, 2]
+          ],
+          "covered_bijections": 34560
+        }
+      },
+      "canonical_orbits_tau8_fixed": [
+        {
+          "tau": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+          "rho": [1, 0, 3, 2, 5, 4, 7, 6, 8],
+          "orbit_size": 1,
+          "fixed_points_tau": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb00"
+        },
+        {
+          "tau": [0, 1, 2, 3, 4, 5, 7, 6, 8],
+          "rho": [1, 0, 3, 2, 5, 4, 6, 7, 8],
+          "orbit_size": 4,
+          "fixed_points_tau": [0, 1, 2, 3, 4, 5, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb01"
+        },
+        {
+          "tau": [0, 1, 2, 3, 4, 6, 5, 7, 8],
+          "rho": [1, 0, 3, 2, 5, 7, 4, 6, 8],
+          "orbit_size": 24,
+          "fixed_points_tau": [0, 1, 2, 3, 4, 7, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb02"
+        },
+        {
+          "tau": [0, 1, 2, 3, 5, 4, 7, 6, 8],
+          "rho": [1, 0, 3, 2, 4, 5, 6, 7, 8],
+          "orbit_size": 6,
+          "fixed_points_tau": [0, 1, 2, 3, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb03"
+        },
+        {
+          "tau": [0, 1, 2, 3, 6, 7, 4, 5, 8],
+          "rho": [1, 0, 3, 2, 7, 6, 5, 4, 8],
+          "orbit_size": 12,
+          "fixed_points_tau": [0, 1, 2, 3, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb04"
+        },
+        {
+          "tau": [0, 1, 2, 4, 3, 5, 7, 6, 8],
+          "rho": [1, 0, 3, 5, 2, 4, 6, 7, 8],
+          "orbit_size": 48,
+          "fixed_points_tau": [0, 1, 2, 5, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb05"
+        },
+        {
+          "tau": [0, 1, 2, 4, 3, 6, 5, 7, 8],
+          "rho": [1, 0, 3, 5, 2, 7, 4, 6, 8],
+          "orbit_size": 96,
+          "fixed_points_tau": [0, 1, 2, 7, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb06"
+        },
+        {
+          "tau": [0, 1, 3, 2, 5, 4, 7, 6, 8],
+          "rho": [1, 0, 2, 3, 4, 5, 6, 7, 8],
+          "orbit_size": 4,
+          "fixed_points_tau": [0, 1, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb07"
+        },
+        {
+          "tau": [0, 1, 3, 2, 6, 7, 4, 5, 8],
+          "rho": [1, 0, 2, 3, 7, 6, 5, 4, 8],
+          "orbit_size": 24,
+          "fixed_points_tau": [0, 1, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb08"
+        },
+        {
+          "tau": [0, 1, 4, 6, 2, 7, 3, 5, 8],
+          "rho": [1, 0, 5, 7, 3, 6, 2, 4, 8],
+          "orbit_size": 32,
+          "fixed_points_tau": [0, 1, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb09"
+        },
+        {
+          "tau": [0, 2, 1, 3, 4, 6, 5, 7, 8],
+          "rho": [1, 3, 0, 2, 5, 7, 4, 6, 8],
+          "orbit_size": 48,
+          "fixed_points_tau": [0, 3, 4, 7, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb10"
+        },
+        {
+          "tau": [0, 2, 1, 3, 5, 4, 7, 6, 8],
+          "rho": [1, 3, 0, 2, 4, 5, 6, 7, 8],
+          "orbit_size": 24,
+          "fixed_points_tau": [0, 3, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb11"
+        },
+        {
+          "tau": [0, 2, 1, 3, 6, 7, 4, 5, 8],
+          "rho": [1, 3, 0, 2, 7, 6, 5, 4, 8],
+          "orbit_size": 48,
+          "fixed_points_tau": [0, 3, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb12"
+        },
+        {
+          "tau": [0, 2, 1, 4, 3, 5, 7, 6, 8],
+          "rho": [1, 3, 0, 5, 2, 4, 6, 7, 8],
+          "orbit_size": 96,
+          "fixed_points_tau": [0, 5, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb13"
+        },
+        {
+          "tau": [0, 2, 1, 4, 3, 6, 5, 7, 8],
+          "rho": [1, 3, 0, 5, 2, 7, 4, 6, 8],
+          "orbit_size": 192,
+          "fixed_points_tau": [0, 7, 8],
+          "tau8_fixed": true,
+          "orbit_id": "orb14"
+        },
+        {
+          "tau": [1, 0, 3, 2, 5, 4, 7, 6, 8],
+          "rho": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+          "orbit_size": 1,
+          "fixed_points_tau": [8],
+          "tau8_fixed": true,
+          "orbit_id": "orb15"
+        },
+        {
+          "tau": [1, 0, 3, 2, 6, 7, 4, 5, 8],
+          "rho": [0, 1, 2, 3, 7, 6, 5, 4, 8],
+          "orbit_size": 12,
+          "fixed_points_tau": [8],
+          "tau8_fixed": true,
+          "orbit_id": "orb16"
+        },
+        {
+          "tau": [1, 0, 4, 6, 2, 7, 3, 5, 8],
+          "rho": [0, 1, 5, 7, 3, 6, 2, 4, 8],
+          "orbit_size": 32,
+          "fixed_points_tau": [8],
+          "tau8_fixed": true,
+          "orbit_id": "orb17"
+        },
+        {
+          "tau": [2, 3, 0, 1, 6, 7, 4, 5, 8],
+          "rho": [3, 2, 1, 0, 7, 6, 5, 4, 8],
+          "orbit_size": 12,
+          "fixed_points_tau": [8],
+          "tau8_fixed": true,
+          "orbit_id": "orb18"
+        },
+        {
+          "tau": [2, 4, 0, 6, 1, 7, 3, 5, 8],
+          "rho": [3, 5, 1, 7, 0, 6, 2, 4, 8],
+          "orbit_size": 48,
+          "fixed_points_tau": [8],
+          "tau8_fixed": true,
+          "orbit_id": "orb19"
+        }
+      ]
+    },
+    "theorem_2b_c2_a5": {
+      "normalized_action": "h(r,c,a,b,d) = (c,r,b,a,pi(d)): L0 idempotent SOLS(10), L1 = L0^T, L2[c][r] = pi(L2[r][c])",
+      "sw_classes": [
+        {
+          "sw": 0,
+          "pi": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+          "fix_pi": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+          "fix_pi_count": 10,
+          "num_vars": 3550,
+          "num_clauses": 68540,
+          "s10_diag_gauge_verified": true,
+          "fix_pi_transitivity_verified": true
+        },
+        {
+          "sw": 1,
+          "pi": [1, 0, 2, 3, 4, 5, 6, 7, 8, 9],
+          "fix_pi": [2, 3, 4, 5, 6, 7, 8, 9],
+          "fix_pi_count": 8,
+          "num_vars": 3530,
+          "num_clauses": 67990,
+          "s10_diag_gauge_verified": true,
+          "fix_pi_transitivity_verified": true
+        },
+        {
+          "sw": 2,
+          "pi": [1, 0, 3, 2, 4, 5, 6, 7, 8, 9],
+          "fix_pi": [4, 5, 6, 7, 8, 9],
+          "fix_pi_count": 6,
+          "num_vars": 3510,
+          "num_clauses": 67480,
+          "s10_diag_gauge_verified": true,
+          "fix_pi_transitivity_verified": true
+        },
+        {
+          "sw": 3,
+          "pi": [1, 0, 3, 2, 5, 4, 6, 7, 8, 9],
+          "fix_pi": [6, 7, 8, 9],
+          "fix_pi_count": 4,
+          "num_vars": 3490,
+          "num_clauses": 67010,
+          "s10_diag_gauge_verified": true,
+          "fix_pi_transitivity_verified": true
+        },
+        {
+          "sw": 4,
+          "pi": [1, 0, 3, 2, 5, 4, 7, 6, 8, 9],
+          "fix_pi": [8, 9],
+          "fix_pi_count": 2,
+          "num_vars": 3470,
+          "num_clauses": 66580,
+          "s10_diag_gauge_verified": true,
+          "fix_pi_transitivity_verified": true
+        },
+        {
+          "sw": 5,
+          "pi": [1, 0, 3, 2, 5, 4, 7, 6, 9, 8],
+          "fix_pi": [],
+          "fix_pi_count": 0,
+          "num_vars": 3450,
+          "num_clauses": 66181,
+          "s10_diag_gauge_verified": true,
+          "fix_pi_transitivity_verified": false
+        }
+      ],
+      "sw4_even_diagonal_multisets_up_to_swap": [
+        [10, 0],
+        [8, 2],
+        [6, 4]
+      ],
+      "sw4_remaining_after_no_m8": [
+        [10, 0],
+        [6, 4]
+      ],
+      "no_m8_mathematical_reason": "If fixed symbol v appears exactly n-2=8 times on the diagonal of L2 (WLOG L2[0..7][0..7]=v, L2[8][8]!=v, L2[9][9]!=v), Latinity of L2 forces the remaining 2 occurrences of v into (8,9) and (9,8). Since L0 is idempotent, L0 takes values 0..7 on the 8 diagonal cells where L2=v, so orthogonality of (L0,L2) forces {L0[8][9], L0[9][8]} = {8, 9}. But L0[8][8]=8 forbids L0[8][9]=8 (same row) and L0[9][9]=9 forbids L0[8][9]=9 (same column), immediate contradiction."
+    }
+  },
+  "positive_calibrations": [
+    {
+      "id": "calib_pos_3mols_n4_6b_sw0_c3_1",
+      "n": 4,
+      "k": 3,
+      "path": "data/witnesses/p2_cals/calib_pos_3mols_n4_6b_sw0_c3_1.json",
+      "verify_mols": {
+        "aut_orders": [96, 96, 96],
+        "conflicts": 0,
+        "k": 3,
+        "kind": "mols",
+        "n": 4,
+        "pair_distinct_counts": {
+          "0-1": 16,
+          "0-2": 16,
+          "1-2": 16
+        },
+        "valid": true
+      },
+      "type": "6B",
+      "sw": 0,
+      "c3": 1,
+      "idem": [3],
+      "pi_rho_involution_verified": true
+    },
+    {
+      "id": "calib_pos_3mols_n7_6b_sw3_c3_2",
+      "n": 7,
+      "k": 3,
+      "path": "data/witnesses/p2_cals/calib_pos_3mols_n7_6b_sw3_c3_2.json",
+      "verify_mols": {
+        "aut_orders": [294, 294, 294],
+        "conflicts": 0,
+        "k": 3,
+        "kind": "mols",
+        "n": 7,
+        "pair_distinct_counts": {
+          "0-1": 49,
+          "0-2": 49,
+          "1-2": 49
+        },
+        "valid": true
+      },
+      "type": "6B",
+      "sw": 3,
+      "c3": 2,
+      "idem": [6],
+      "pi_rho_involution_verified": true
+    },
+    {
+      "id": "calib_pos_3mols_n7_6b_sw3_c3_2_sb",
+      "n": 7,
+      "k": 3,
+      "path": "data/witnesses/p2_cals/calib_pos_3mols_n7_6b_sw3_c3_2_sb.json",
+      "verify_mols": {
+        "aut_orders": [294, 294, 294],
+        "conflicts": 0,
+        "k": 3,
+        "kind": "mols",
+        "n": 7,
+        "pair_distinct_counts": {
+          "0-1": 49,
+          "0-2": 49,
+          "1-2": 49
+        },
+        "valid": true
+      },
+      "type": "6B",
+      "sw": 3,
+      "c3": 2,
+      "idem": [6],
+      "pi_rho_involution_verified": true,
+      "sb_units": [
+        ["y", 6, 0, 0]
+      ]
+    },
+    {
+      "id": "calib_pos_3mols_n4_c2_sw0",
+      "n": 4,
+      "k": 3,
+      "path": "data/witnesses/p2_cals/calib_pos_3mols_n4_c2_sw0.json",
+      "verify_mols": {
+        "aut_orders": [96, 96, 96],
+        "conflicts": 0,
+        "k": 3,
+        "kind": "mols",
+        "n": 4,
+        "pair_distinct_counts": {
+          "0-1": 16,
+          "0-2": 16,
+          "1-2": 16
+        },
+        "valid": true
+      },
+      "type": "C2",
+      "sw": 0,
+      "pi": [0, 1, 2, 3],
+      "l2_diag": [0, 0, 0, 0],
+      "c2_oa_invariant": true
+    },
+    {
+      "id": "calib_pos_3mols_n5_c2_sw0",
+      "n": 5,
+      "k": 3,
+      "path": "data/witnesses/p2_cals/calib_pos_3mols_n5_c2_sw0.json",
+      "verify_mols": {
+        "aut_orders": [100, 100, 100],
+        "conflicts": 0,
+        "k": 3,
+        "kind": "mols",
+        "n": 5,
+        "pair_distinct_counts": {
+          "0-1": 25,
+          "0-2": 25,
+          "1-2": 25
+        },
+        "valid": true
+      },
+      "type": "C2",
+      "sw": 0,
+      "pi": [0, 1, 2, 3, 4],
+      "l2_diag": [0, 3, 4, 2, 1],
+      "c2_oa_invariant": true
+    },
+    {
+      "id": "calib_pos_3mols_n5_c2_sw2",
+      "n": 5,
+      "k": 3,
+      "path": "data/witnesses/p2_cals/calib_pos_3mols_n5_c2_sw2.json",
+      "verify_mols": {
+        "aut_orders": [100, 100, 100],
+        "conflicts": 0,
+        "k": 3,
+        "kind": "mols",
+        "n": 5,
+        "pair_distinct_counts": {
+          "0-1": 25,
+          "0-2": 25,
+          "1-2": 25
+        },
+        "valid": true
+      },
+      "type": "C2",
+      "sw": 2,
+      "pi": [1, 0, 3, 2, 4],
+      "l2_diag": [4, 4, 4, 4, 4],
+      "c2_oa_invariant": true
+    }
+  ],
+  "negative_calibrations": [
+    {
+      "id": "calib_neg_3mols_n4_c2_sw1",
+      "type": "C2",
+      "n": 4,
+      "sw": 1,
+      "cnf_rel": "build/proofs/p2/calib_neg_3mols_n4_c2_sw1.cnf",
+      "drat_rel": "build/proofs/p2/calib_neg_3mols_n4_c2_sw1.drat",
+      "cnf_bytes": 20066,
+      "drat_bytes": 576,
+      "cold_solver": "g42"
+    },
+    {
+      "id": "calib_neg_3mols_n4_6b_sw1_c3_1",
+      "type": "6B",
+      "n": 4,
+      "sw": 1,
+      "c3": 1,
+      "cnf_rel": "build/proofs/p2/calib_neg_3mols_n4_6b_sw1_c3_1.cnf",
+      "drat_rel": "build/proofs/p2/calib_neg_3mols_n4_6b_sw1_c3_1.drat",
+      "cnf_bytes": 20309,
+      "drat_bytes": 259,
+      "cold_solver": "g42"
+    }
+  ],
+  "theorem_2a_lemmas_count": 4,
+  "theorem_2a_orbit_cases_count": 21,
+  "theorem_2a_orbit_leaves_count": 29,
+  "theorem_2a_type_6b_closed_classes": "20/24 (sw=5 and sw=4 both 100% closed)",
+  "theorem_2b_c2_closed_cases_count": 6,
+  "closed_cases_count": 31,
+  "total_unsat_leaves": 39,
+  "max_cnf_bytes": 1032756,
+  "max_drat_bytes": 1372995,
+  "total_proof_runtime_sec": 285.224,
+  "cases": [
+    {
+      "case_id": "lemma_6b_sw4_no_swap_idem",
+      "section": "2A_lemma",
+      "group": "6B",
+      "sw": 4,
+      "c3": 3,
+      "idem": null,
+      "extra": [
+        ["x", 0, 0, 0]
+      ],
+      "sb_desc": "unbroken 6b_sw4_c3_3 + x(0,0,0) (WLOG for all swap points 0..7 via C_{S_10}(pi))",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "lemma_6b_sw4_no_swap_idem",
+          "case_id": "lemma_6b_sw4_no_swap_idem",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/lemma_6b_sw4_no_swap_idem.cnf",
+          "drat_rel": "build/proofs/p2/lemma_6b_sw4_no_swap_idem.drat",
+          "cnf_bytes": 1026760,
+          "drat_bytes": 378,
+          "cold_solver": "g42",
+          "runtime_sec": 0.638
+        }
+      ]
+    },
+    {
+      "case_id": "lemma_6b_sw4_no_two_fix_idem",
+      "section": "2A_lemma",
+      "group": "6B",
+      "sw": 4,
+      "c3": 3,
+      "idem": null,
+      "extra": [
+        ["x", 8, 8, 8],
+        ["x", 9, 9, 9]
+      ],
+      "sb_desc": "unbroken 6b_sw4_c3_3 + x(8,8,8) + x(9,9,9)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "lemma_6b_sw4_no_two_fix_idem",
+          "case_id": "lemma_6b_sw4_no_two_fix_idem",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/lemma_6b_sw4_no_two_fix_idem.cnf",
+          "drat_rel": "build/proofs/p2/lemma_6b_sw4_no_two_fix_idem.drat",
+          "cnf_bytes": 1026768,
+          "drat_bytes": 290,
+          "cold_solver": "g42",
+          "runtime_sec": 0.431
+        }
+      ]
+    },
+    {
+      "case_id": "lemma_6b_sw4_no_zero_idem",
+      "section": "2A_lemma",
+      "group": "6B",
+      "sw": 4,
+      "c3": 3,
+      "idem": null,
+      "extra": [
+        ["-x", 0, 0, 0],
+        ["-x", 1, 1, 1],
+        ["-x", 2, 2, 2],
+        ["-x", 3, 3, 3],
+        ["-x", 4, 4, 4],
+        ["-x", 5, 5, 5],
+        ["-x", 6, 6, 6],
+        ["-x", 7, 7, 7],
+        ["-x", 8, 8, 8],
+        ["-x", 9, 9, 9]
+      ],
+      "sb_desc": "unbroken 6b_sw4_c3_3 + -x(r,r,r) for r=0..9",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "lemma_6b_sw4_no_zero_idem",
+          "case_id": "lemma_6b_sw4_no_zero_idem",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/lemma_6b_sw4_no_zero_idem.cnf",
+          "drat_rel": "build/proofs/p2/lemma_6b_sw4_no_zero_idem.drat",
+          "cnf_bytes": 1026795,
+          "drat_bytes": 15,
+          "cold_solver": "g42",
+          "runtime_sec": 0.385
+        }
+      ]
+    },
+    {
+      "case_id": "lemma_6b_sw4_tau8_fixed",
+      "section": "2A_lemma",
+      "group": "6B",
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["-x", 9, 8, 8]
+      ],
+      "sb_desc": "idem={9} + -x(9,8,8) (forces tau(8)=rho(8)=8)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "lemma_6b_sw4_tau8_fixed",
+          "case_id": "lemma_6b_sw4_tau8_fixed",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/lemma_6b_sw4_tau8_fixed.cnf",
+          "drat_rel": "build/proofs/p2/lemma_6b_sw4_tau8_fixed.drat",
+          "cnf_bytes": 1026873,
+          "drat_bytes": 2,
+          "cold_solver": "g42",
+          "runtime_sec": 0.389
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb00_a",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb00_a",
+      "tau": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 5],
+        ["x", 9, 5, 4],
+        ["x", 9, 6, 7],
+        ["x", 9, 7, 6],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0],
+        ["y", 9, 0, 1],
+        ["y", 9, 1, 2],
+        ["y", 9, 2, 3]
+      ],
+      "sb_desc": "orb00 (tau=id, rho=pi) subcase A: y(9,8,0), y(9,0,1), y(9,1,2), y(9,2,3) [5,760/40,320]",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb00_a",
+          "case_id": "6b_sw4_c3_3_orb00_a",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_a.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_a.drat",
+          "cnf_bytes": 1026945,
+          "drat_bytes": 16,
+          "cold_solver": "g42",
+          "runtime_sec": 0.414
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb00_b",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb00_b",
+      "tau": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 5],
+        ["x", 9, 5, 4],
+        ["x", 9, 6, 7],
+        ["x", 9, 7, 6],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0],
+        ["y", 9, 0, 1],
+        ["y", 9, 1, 3],
+        ["y", 9, 2, 2]
+      ],
+      "sb_desc": "orb00 (tau=id, rho=pi) subcase B: y(9,8,0), y(9,0,1), y(9,1,3), y(9,2,2) [34,560/40,320]",
+      "verdict": "UNSAT",
+      "leaf_count": 9,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b0000",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "0000",
+          "depth": 4,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b0000.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b0000.drat",
+          "cnf_bytes": 1026980,
+          "drat_bytes": 1340630,
+          "cold_solver": "g42",
+          "runtime_sec": 26.726
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b0001",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "0001",
+          "depth": 4,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b0001.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b0001.drat",
+          "cnf_bytes": 1026980,
+          "drat_bytes": 1106609,
+          "cold_solver": "g42",
+          "runtime_sec": 20.81
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b001",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "001",
+          "depth": 3,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b001.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b001.drat",
+          "cnf_bytes": 1026973,
+          "drat_bytes": 1259854,
+          "cold_solver": "g42",
+          "runtime_sec": 19.946
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b01",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "01",
+          "depth": 2,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b01.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b01.drat",
+          "cnf_bytes": 1026973,
+          "drat_bytes": 1372995,
+          "cold_solver": "g42",
+          "runtime_sec": 35.97
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b10000",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "10000",
+          "depth": 5,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b10000.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b10000.drat",
+          "cnf_bytes": 1026994,
+          "drat_bytes": 1141630,
+          "cold_solver": "g42",
+          "runtime_sec": 29.148
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b10001",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "10001",
+          "depth": 5,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b10001.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b10001.drat",
+          "cnf_bytes": 1026994,
+          "drat_bytes": 1053085,
+          "cold_solver": "g42",
+          "runtime_sec": 20.959
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b1001",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "1001",
+          "depth": 4,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b1001.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b1001.drat",
+          "cnf_bytes": 1026994,
+          "drat_bytes": 962217,
+          "cold_solver": "g42",
+          "runtime_sec": 21.611
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b101",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "101",
+          "depth": 3,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b101.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b101.drat",
+          "cnf_bytes": 1026980,
+          "drat_bytes": 1217234,
+          "cold_solver": "g42",
+          "runtime_sec": 31.202
+        },
+        {
+          "stem": "6b_sw4_c3_3_orb00_b_b11",
+          "case_id": "6b_sw4_c3_3_orb00_b",
+          "bits": "11",
+          "depth": 2,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b11.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb00_b_b11.drat",
+          "cnf_bytes": 1026973,
+          "drat_bytes": 1282052,
+          "cold_solver": "g42",
+          "runtime_sec": 53.78
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb01",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb01",
+      "tau": [0, 1, 2, 3, 4, 5, 7, 6, 8],
+      "orbit_size": 4,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 5],
+        ["x", 9, 5, 4],
+        ["x", 9, 6, 6],
+        ["x", 9, 7, 7],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb01 (|orb|=4): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb01",
+          "case_id": "6b_sw4_c3_3_orb01",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb01.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb01.drat",
+          "cnf_bytes": 1026918,
+          "drat_bytes": 1625,
+          "cold_solver": "g42",
+          "runtime_sec": 0.421
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb02",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb02",
+      "tau": [0, 1, 2, 3, 4, 6, 5, 7, 8],
+      "orbit_size": 24,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 5],
+        ["x", 9, 5, 7],
+        ["x", 9, 6, 4],
+        ["x", 9, 7, 6],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb02 (|orb|=24): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb02",
+          "case_id": "6b_sw4_c3_3_orb02",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb02.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb02.drat",
+          "cnf_bytes": 1026918,
+          "drat_bytes": 662,
+          "cold_solver": "g42",
+          "runtime_sec": 0.445
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb03",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb03",
+      "tau": [0, 1, 2, 3, 5, 4, 7, 6, 8],
+      "orbit_size": 6,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 4],
+        ["x", 9, 5, 5],
+        ["x", 9, 6, 6],
+        ["x", 9, 7, 7],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb03 (|orb|=6): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb03",
+          "case_id": "6b_sw4_c3_3_orb03",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb03.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb03.drat",
+          "cnf_bytes": 1026912,
+          "drat_bytes": 247690,
+          "cold_solver": "g42",
+          "runtime_sec": 1.302
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb04",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb04",
+      "tau": [0, 1, 2, 3, 6, 7, 4, 5, 8],
+      "orbit_size": 12,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 7],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 5],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb04 (|orb|=12): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb04",
+          "case_id": "6b_sw4_c3_3_orb04",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb04.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb04.drat",
+          "cnf_bytes": 1026912,
+          "drat_bytes": 253439,
+          "cold_solver": "g42",
+          "runtime_sec": 2.679
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb05",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb05",
+      "tau": [0, 1, 2, 4, 3, 5, 7, 6, 8],
+      "orbit_size": 48,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 5],
+        ["x", 9, 4, 2],
+        ["x", 9, 5, 4],
+        ["x", 9, 6, 6],
+        ["x", 9, 7, 7],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb05 (|orb|=48): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb05",
+          "case_id": "6b_sw4_c3_3_orb05",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb05.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb05.drat",
+          "cnf_bytes": 1026912,
+          "drat_bytes": 473207,
+          "cold_solver": "g42",
+          "runtime_sec": 4.582
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb06",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb06",
+      "tau": [0, 1, 2, 4, 3, 6, 5, 7, 8],
+      "orbit_size": 96,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 3],
+        ["x", 9, 3, 5],
+        ["x", 9, 4, 2],
+        ["x", 9, 5, 7],
+        ["x", 9, 6, 4],
+        ["x", 9, 7, 6],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb06 (|orb|=96): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb06",
+          "case_id": "6b_sw4_c3_3_orb06",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb06.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb06.drat",
+          "cnf_bytes": 1026912,
+          "drat_bytes": 385311,
+          "cold_solver": "g42",
+          "runtime_sec": 4.159
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb07",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb07",
+      "tau": [0, 1, 3, 2, 5, 4, 7, 6, 8],
+      "orbit_size": 4,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 2],
+        ["x", 9, 3, 3],
+        ["x", 9, 4, 4],
+        ["x", 9, 5, 5],
+        ["x", 9, 6, 6],
+        ["x", 9, 7, 7],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb07 (|orb|=4): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb07",
+          "case_id": "6b_sw4_c3_3_orb07",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb07.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb07.drat",
+          "cnf_bytes": 1026906,
+          "drat_bytes": 329,
+          "cold_solver": "g42",
+          "runtime_sec": 0.456
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb08",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb08",
+      "tau": [0, 1, 3, 2, 6, 7, 4, 5, 8],
+      "orbit_size": 24,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 2],
+        ["x", 9, 3, 3],
+        ["x", 9, 4, 7],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 5],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb08 (|orb|=24): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb08",
+          "case_id": "6b_sw4_c3_3_orb08",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb08.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb08.drat",
+          "cnf_bytes": 1026906,
+          "drat_bytes": 329,
+          "cold_solver": "g42",
+          "runtime_sec": 0.426
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb09",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb09",
+      "tau": [0, 1, 4, 6, 2, 7, 3, 5, 8],
+      "orbit_size": 32,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 0],
+        ["x", 9, 2, 5],
+        ["x", 9, 3, 7],
+        ["x", 9, 4, 3],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 2],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb09 (|orb|=32): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb09",
+          "case_id": "6b_sw4_c3_3_orb09",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb09.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb09.drat",
+          "cnf_bytes": 1026906,
+          "drat_bytes": 329,
+          "cold_solver": "g42",
+          "runtime_sec": 0.457
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb10",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb10",
+      "tau": [0, 2, 1, 3, 4, 6, 5, 7, 8],
+      "orbit_size": 48,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 3],
+        ["x", 9, 2, 0],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 5],
+        ["x", 9, 5, 7],
+        ["x", 9, 6, 4],
+        ["x", 9, 7, 6],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb10 (|orb|=48): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb10",
+          "case_id": "6b_sw4_c3_3_orb10",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb10.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb10.drat",
+          "cnf_bytes": 1026913,
+          "drat_bytes": 99152,
+          "cold_solver": "g42",
+          "runtime_sec": 1.019
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb11",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb11",
+      "tau": [0, 2, 1, 3, 5, 4, 7, 6, 8],
+      "orbit_size": 24,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 3],
+        ["x", 9, 2, 0],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 4],
+        ["x", 9, 5, 5],
+        ["x", 9, 6, 6],
+        ["x", 9, 7, 7],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb11 (|orb|=24): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb11",
+          "case_id": "6b_sw4_c3_3_orb11",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb11.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb11.drat",
+          "cnf_bytes": 1026907,
+          "drat_bytes": 14710,
+          "cold_solver": "g42",
+          "runtime_sec": 0.625
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb12",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb12",
+      "tau": [0, 2, 1, 3, 6, 7, 4, 5, 8],
+      "orbit_size": 48,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 3],
+        ["x", 9, 2, 0],
+        ["x", 9, 3, 2],
+        ["x", 9, 4, 7],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 5],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb12 (|orb|=48): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb12",
+          "case_id": "6b_sw4_c3_3_orb12",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb12.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb12.drat",
+          "cnf_bytes": 1026907,
+          "drat_bytes": 13777,
+          "cold_solver": "g42",
+          "runtime_sec": 0.645
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb13",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb13",
+      "tau": [0, 2, 1, 4, 3, 5, 7, 6, 8],
+      "orbit_size": 96,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 3],
+        ["x", 9, 2, 0],
+        ["x", 9, 3, 5],
+        ["x", 9, 4, 2],
+        ["x", 9, 5, 4],
+        ["x", 9, 6, 6],
+        ["x", 9, 7, 7],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb13 (|orb|=96): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb13",
+          "case_id": "6b_sw4_c3_3_orb13",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb13.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb13.drat",
+          "cnf_bytes": 1026907,
+          "drat_bytes": 10282,
+          "cold_solver": "g42",
+          "runtime_sec": 0.643
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb14",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb14",
+      "tau": [0, 2, 1, 4, 3, 6, 5, 7, 8],
+      "orbit_size": 192,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 1],
+        ["x", 9, 1, 3],
+        ["x", 9, 2, 0],
+        ["x", 9, 3, 5],
+        ["x", 9, 4, 2],
+        ["x", 9, 5, 7],
+        ["x", 9, 6, 4],
+        ["x", 9, 7, 6],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb14 (|orb|=192): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb14",
+          "case_id": "6b_sw4_c3_3_orb14",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb14.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb14.drat",
+          "cnf_bytes": 1026907,
+          "drat_bytes": 10073,
+          "cold_solver": "g42",
+          "runtime_sec": 0.642
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb15",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb15",
+      "tau": [1, 0, 3, 2, 5, 4, 7, 6, 8],
+      "orbit_size": 1,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 0],
+        ["x", 9, 1, 1],
+        ["x", 9, 2, 2],
+        ["x", 9, 3, 3],
+        ["x", 9, 4, 4],
+        ["x", 9, 5, 5],
+        ["x", 9, 6, 6],
+        ["x", 9, 7, 7],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb15 (|orb|=1): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb15",
+          "case_id": "6b_sw4_c3_3_orb15",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb15.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb15.drat",
+          "cnf_bytes": 1026900,
+          "drat_bytes": 464,
+          "cold_solver": "g42",
+          "runtime_sec": 0.415
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb16",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb16",
+      "tau": [1, 0, 3, 2, 6, 7, 4, 5, 8],
+      "orbit_size": 12,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 0],
+        ["x", 9, 1, 1],
+        ["x", 9, 2, 2],
+        ["x", 9, 3, 3],
+        ["x", 9, 4, 7],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 5],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb16 (|orb|=12): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb16",
+          "case_id": "6b_sw4_c3_3_orb16",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb16.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb16.drat",
+          "cnf_bytes": 1026900,
+          "drat_bytes": 393,
+          "cold_solver": "g42",
+          "runtime_sec": 0.418
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb17",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb17",
+      "tau": [1, 0, 4, 6, 2, 7, 3, 5, 8],
+      "orbit_size": 32,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 0],
+        ["x", 9, 1, 1],
+        ["x", 9, 2, 5],
+        ["x", 9, 3, 7],
+        ["x", 9, 4, 3],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 2],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb17 (|orb|=32): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb17",
+          "case_id": "6b_sw4_c3_3_orb17",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb17.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb17.drat",
+          "cnf_bytes": 1026900,
+          "drat_bytes": 393,
+          "cold_solver": "g42",
+          "runtime_sec": 0.404
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb18",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb18",
+      "tau": [2, 3, 0, 1, 6, 7, 4, 5, 8],
+      "orbit_size": 12,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 3],
+        ["x", 9, 1, 2],
+        ["x", 9, 2, 1],
+        ["x", 9, 3, 0],
+        ["x", 9, 4, 7],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 5],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb18 (|orb|=12): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb18",
+          "case_id": "6b_sw4_c3_3_orb18",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb18.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb18.drat",
+          "cnf_bytes": 1026901,
+          "drat_bytes": 393,
+          "cold_solver": "g42",
+          "runtime_sec": 0.418
+        }
+      ]
+    },
+    {
+      "case_id": "6b_sw4_c3_3_orb19",
+      "section": "2A_orbit",
+      "group": "6B",
+      "orbit_id": "orb19",
+      "tau": [2, 4, 0, 6, 1, 7, 3, 5, 8],
+      "orbit_size": 48,
+      "sw": 4,
+      "c3": 3,
+      "idem": [9],
+      "extra": [
+        ["x", 9, 0, 3],
+        ["x", 9, 1, 5],
+        ["x", 9, 2, 1],
+        ["x", 9, 3, 7],
+        ["x", 9, 4, 0],
+        ["x", 9, 5, 6],
+        ["x", 9, 6, 2],
+        ["x", 9, 7, 4],
+        ["x", 9, 8, 8],
+        ["y", 9, 8, 0]
+      ],
+      "sb_desc": "orb19 (|orb|=48): row-9 L0[9][c]=pi[tau[c]] + C(q) y(9,8,0)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "6b_sw4_c3_3_orb19",
+          "case_id": "6b_sw4_c3_3_orb19",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/6b_sw4_c3_3_orb19.cnf",
+          "drat_rel": "build/proofs/p2/6b_sw4_c3_3_orb19.drat",
+          "cnf_bytes": 1026901,
+          "drat_bytes": 393,
+          "cold_solver": "g42",
+          "runtime_sec": 0.421
+        }
+      ]
+    },
+    {
+      "case_id": "c2_n10_sw5",
+      "section": "2B_c2",
+      "group": "C2",
+      "sw": 5,
+      "extra": [],
+      "sb_desc": "unbroken C_2 n=10 sw=5 (Fix(pi)=empty)",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "c2_n10_sw5",
+          "case_id": "c2_n10_sw5",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/c2_n10_sw5.cnf",
+          "drat_rel": "build/proofs/p2/c2_n10_sw5.drat",
+          "cnf_bytes": 994947,
+          "drat_bytes": 2,
+          "cold_solver": "g42",
+          "runtime_sec": 0.241
+        }
+      ]
+    },
+    {
+      "case_id": "c2_n10_no_m8_sw0",
+      "section": "2B_c2",
+      "group": "C2",
+      "sw": 0,
+      "extra": [
+        ["z", 0, 0, 9],
+        ["z", 1, 1, 9],
+        ["z", 2, 2, 9],
+        ["z", 3, 3, 9],
+        ["z", 4, 4, 9],
+        ["z", 5, 5, 9],
+        ["z", 6, 6, 9],
+        ["z", 7, 7, 9],
+        ["-z", 8, 8, 9],
+        ["-z", 9, 9, 9]
+      ],
+      "sb_desc": "C_2 n=10 sw=0: m_9=8 on diag(L2) (WLOG for all v in Fix(pi) via S_10 diag gauge & C(pi))",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "c2_n10_no_m8_sw0",
+          "case_id": "c2_n10_no_m8_sw0",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/c2_n10_no_m8_sw0.cnf",
+          "drat_rel": "build/proofs/p2/c2_n10_no_m8_sw0.drat",
+          "cnf_bytes": 1032756,
+          "drat_bytes": 343,
+          "cold_solver": "g42",
+          "runtime_sec": 0.385
+        }
+      ]
+    },
+    {
+      "case_id": "c2_n10_no_m8_sw1",
+      "section": "2B_c2",
+      "group": "C2",
+      "sw": 1,
+      "extra": [
+        ["z", 0, 0, 9],
+        ["z", 1, 1, 9],
+        ["z", 2, 2, 9],
+        ["z", 3, 3, 9],
+        ["z", 4, 4, 9],
+        ["z", 5, 5, 9],
+        ["z", 6, 6, 9],
+        ["z", 7, 7, 9],
+        ["-z", 8, 8, 9],
+        ["-z", 9, 9, 9]
+      ],
+      "sb_desc": "C_2 n=10 sw=1: m_9=8 on diag(L2) (WLOG for all v in Fix(pi) via S_10 diag gauge & C(pi))",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "c2_n10_no_m8_sw1",
+          "case_id": "c2_n10_no_m8_sw1",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/c2_n10_no_m8_sw1.cnf",
+          "drat_rel": "build/proofs/p2/c2_n10_no_m8_sw1.drat",
+          "cnf_bytes": 1024092,
+          "drat_bytes": 343,
+          "cold_solver": "g42",
+          "runtime_sec": 0.379
+        }
+      ]
+    },
+    {
+      "case_id": "c2_n10_no_m8_sw2",
+      "section": "2B_c2",
+      "group": "C2",
+      "sw": 2,
+      "extra": [
+        ["z", 0, 0, 9],
+        ["z", 1, 1, 9],
+        ["z", 2, 2, 9],
+        ["z", 3, 3, 9],
+        ["z", 4, 4, 9],
+        ["z", 5, 5, 9],
+        ["z", 6, 6, 9],
+        ["z", 7, 7, 9],
+        ["-z", 8, 8, 9],
+        ["-z", 9, 9, 9]
+      ],
+      "sb_desc": "C_2 n=10 sw=2: m_9=8 on diag(L2) (WLOG for all v in Fix(pi) via S_10 diag gauge & C(pi))",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "c2_n10_no_m8_sw2",
+          "case_id": "c2_n10_no_m8_sw2",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/c2_n10_no_m8_sw2.cnf",
+          "drat_rel": "build/proofs/p2/c2_n10_no_m8_sw2.drat",
+          "cnf_bytes": 1015988,
+          "drat_bytes": 343,
+          "cold_solver": "g42",
+          "runtime_sec": 0.395
+        }
+      ]
+    },
+    {
+      "case_id": "c2_n10_no_m8_sw3",
+      "section": "2B_c2",
+      "group": "C2",
+      "sw": 3,
+      "extra": [
+        ["z", 0, 0, 9],
+        ["z", 1, 1, 9],
+        ["z", 2, 2, 9],
+        ["z", 3, 3, 9],
+        ["z", 4, 4, 9],
+        ["z", 5, 5, 9],
+        ["z", 6, 6, 9],
+        ["z", 7, 7, 9],
+        ["-z", 8, 8, 9],
+        ["-z", 9, 9, 9]
+      ],
+      "sb_desc": "C_2 n=10 sw=3: m_9=8 on diag(L2) (WLOG for all v in Fix(pi) via S_10 diag gauge & C(pi))",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "c2_n10_no_m8_sw3",
+          "case_id": "c2_n10_no_m8_sw3",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/c2_n10_no_m8_sw3.cnf",
+          "drat_rel": "build/proofs/p2/c2_n10_no_m8_sw3.drat",
+          "cnf_bytes": 1008444,
+          "drat_bytes": 343,
+          "cold_solver": "g42",
+          "runtime_sec": 0.396
+        }
+      ]
+    },
+    {
+      "case_id": "c2_n10_no_m8_sw4",
+      "section": "2B_c2",
+      "group": "C2",
+      "sw": 4,
+      "extra": [
+        ["z", 0, 0, 9],
+        ["z", 1, 1, 9],
+        ["z", 2, 2, 9],
+        ["z", 3, 3, 9],
+        ["z", 4, 4, 9],
+        ["z", 5, 5, 9],
+        ["z", 6, 6, 9],
+        ["z", 7, 7, 9],
+        ["-z", 8, 8, 9],
+        ["-z", 9, 9, 9]
+      ],
+      "sb_desc": "C_2 n=10 sw=4: m_9=8 on diag(L2) (WLOG for all v in Fix(pi) via S_10 diag gauge & C(pi))",
+      "verdict": "UNSAT",
+      "leaf_count": 1,
+      "leaves": [
+        {
+          "stem": "c2_n10_no_m8_sw4",
+          "case_id": "c2_n10_no_m8_sw4",
+          "bits": "",
+          "depth": 0,
+          "cnf_rel": "build/proofs/p2/c2_n10_no_m8_sw4.cnf",
+          "drat_rel": "build/proofs/p2/c2_n10_no_m8_sw4.drat",
+          "cnf_bytes": 1001460,
+          "drat_bytes": 343,
+          "cold_solver": "g42",
+          "runtime_sec": 0.442
+        }
+      ]
+    }
+  ],
+  "open_frontier": [
+    {
+      "case_id": "c2_n10_sw4_m10_0",
+      "group": "C2",
+      "description": "C_2 n=10 sw=4 diagonal multiset (10,0)",
+      "verdict": "TIMEOUT_OPEN",
+      "conflict_budget": 30000,
+      "conflicts": 30001,
+      "runtime_sec": 2.068,
+      "num_vars": 3470,
+      "num_clauses": 66590
+    },
+    {
+      "case_id": "c2_n10_sw4_m6_4",
+      "group": "C2",
+      "description": "C_2 n=10 sw=4 diagonal multiset (6,4)",
+      "verdict": "TIMEOUT_OPEN",
+      "conflict_budget": 30000,
+      "conflicts": 30000,
+      "runtime_sec": 1.775,
+      "num_vars": 3470,
+      "num_clauses": 66590
+    },
+    {
+      "case_id": "c2_n10_sw0",
+      "group": "C2",
+      "description": "C_2 n=10 sw=0 (SOLSSOM(10), unbroken)",
+      "verdict": "TIMEOUT_OPEN",
+      "conflict_budget": 30000,
+      "conflicts": 30002,
+      "runtime_sec": 2.043,
+      "num_vars": 3550,
+      "num_clauses": 68540
+    },
+    {
+      "case_id": "6b_sw3_c3_3",
+      "group": "6B",
+      "description": "Type-6B n=10 sw=3 c3=3 (r09 open frontier)",
+      "verdict": "TIMEOUT_OPEN",
+      "conflict_budget": 30000,
+      "conflicts": 30003,
+      "runtime_sec": 2.367,
+      "num_vars": 3163,
+      "num_clauses": 69854
+    }
+  ]
+}
